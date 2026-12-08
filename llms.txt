@@ -1,0 +1,31 @@
+# Rainmaker by ArcheMatch
+
+> Rainmaker is a client prospecting and growth system for financial advisors. It finds and wins an advisor's highest-compatibility clients using Jungian archetype matching and AI, and includes Ask Archie, a personal coach trained on decades of real advisor experience. Built by ArcheMatch, Inc.
+
+Key facts:
+- Audience: individual financial advisors, advisor teams, and wealth management firms.
+- Approach: matching by psychology, not keywords. Advisors take an archetype assessment, name their best existing clients (exemplars), and receive prospects whose archetypes complement theirs, plus personalized outreach.
+- Four steps: discover your archetype, name your exemplars, get matched prospects, reach out with a personal touch.
+- Ask Archie: an on-demand coach for prospecting, referrals, outreach, and practice questions, built from the founders' advisor training experience.
+- Pricing: $4,799 per advisor per year. Firms can start with a 90-day pilot; enterprise pricing is custom.
+- Founders: Gary Sinderbrand (40-year financial advisor and advisor trainer), with Dr. Jimmie Lenz and Ole Nielsen.
+
+## Main pages
+
+- [Home](https://archematch.com/): product overview, how it works, pricing, team, and demo video
+- [Founders Rate](https://archematch.com/founders.html): early-adopter pricing offer
+- [Rainmaker vs. the competition](https://archematch.com/competitors.html): how psychology-based matching compares with data-list prospecting tools
+
+## Research and articles
+
+- [The Psychology of Alignment, full white paper](https://archematch.com/blog/psychology-of-alignment-whitepaper.html)
+- [A financial advisor's guide to Jungian archetypes](https://archematch.com/blog/jungian-archetypes-financial-advisors.html)
+- [Why your best clients aren't your "type"](https://archematch.com/blog/complementary-alignment-science.html)
+- [Cold calls to chemistry: the empirical case for psychological prospecting](https://archematch.com/blog/empirical-case-psychological-prospecting.html)
+- [The $6B failure: why cold outreach is broken](https://archematch.com/blog/cold-outreach-broken.html)
+- [The senior advisor's hidden goldmine](https://archematch.com/blog/gatherer-senior-advisors.html)
+- [Blog index](https://archematch.com/blog/)
+
+## Optional
+
+- [Privacy policy](https://archematch.com/privacy.html)
